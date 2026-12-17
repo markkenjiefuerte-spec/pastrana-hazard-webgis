@@ -1,0 +1,19 @@
+id,name,feature_type,risk_level,latitude,longitude,capacity_or_notes
+1,Brgy. Jones Lowland Riverbank,Flood,High,11.1245,124.892,High riverine overflow susceptibility during heavy typhoon rainfall
+2,Brgy. Tingib Creek Floodplain,Flood,High,11.119,124.8985,Deep floodwater accumulation >1.2m near tributary bend
+3,Brgy. Manaybanay Rice Basin,Flood,High,11.1415,124.896,Low-lying agricultural basin prone to rapid sheet flooding
+4,Brgy. Halaba Low-Lying Sector,Flood,Moderate,11.128,124.878,Moderate road inundation up to 0.5m during sustained rains
+5,Poblacion District 4 Drainage Zone,Flood,Moderate,11.1305,124.8882,Localized street ponding due to clogged drainage outfall
+6,Brgy. Dumarag Crossing,Flood,Low,11.137,124.881,Minor surface runoff; passable to light vehicles
+7,Brgy. Yapad Upland Slope,Landslide,High,11.149,124.8645,Steep weathered hillside; high rain-induced landslide risk
+8,Brgy. Lima-a Rolling Ridge,Landslide,High,11.1455,124.859,Unstable soil mantle along upper barangay access road
+9,Brgy. Cacawan Hillslope,Landslide,Moderate,11.1395,124.8685,Moderate slope instability; monitor tension cracks during storms
+10,Brgy. Maricum Foot-Slope,Landslide,Moderate,11.121,124.8695,Moderate debris-flow susceptibility near creek gully
+11,Brgy. Malitbogay Gentle Slope,Landslide,Low,11.1265,124.8725,Low landslide susceptibility; well-vegetated gentle terrain
+12,Brgy. Macalpi-ay Elevated Plain,Landslide,Low,11.1155,124.876,Minimal slope angle; stable ground conditions
+13,Pastrana Central School Evacuation Center,Evacuation Center,Safe,11.1338,124.8868,Capacity: 500 evacuees | Elevated concrete classrooms
+14,Pastrana Municipal Gymnasium,Evacuation Center,Safe,11.1322,124.8849,Capacity: 650 evacuees | Primary municipal evacuation hub with generator
+15,Juan Villablanca Memorial High School,Evacuation Center,Safe,11.1355,124.8895,Capacity: 400 evacuees | Designated multi-barangay shelter
+16,Brgy. Manaybanay Covered Court,Evacuation Center,Safe,11.1428,124.8935,Capacity: 220 evacuees | Elevated barangay shelter
+17,Brgy. Halaba Multi-Purpose Hall,Evacuation Center,Safe,11.1292,124.8798,Capacity: 180 evacuees | Safe zone outside floodplain
+18,Brgy. Dumarag Barangay Hall & Court,Evacuation Center,Safe,11.1365,124.8825,Capacity: 200 evacuees | Accessible along main highway

@@ -1,0 +1,347 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1,
+        "name": "Brgy. Jones Lowland Riverbank",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "capacity_or_notes": "High riverine overflow susceptibility during heavy typhoon rainfall",
+        "noah_url": "https://noah.up.edu.ph/know-your-hazards",
+        "noah_label": "Verify Flood Hazard on Project NOAH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.892,
+          11.1245
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2,
+        "name": "Brgy. Tingib Creek Floodplain",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "capacity_or_notes": "Deep floodwater accumulation >1.2m near tributary bend",
+        "noah_url": "https://noah.up.edu.ph/know-your-hazards",
+        "noah_label": "Verify Flood Hazard on Project NOAH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.8985,
+          11.119
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 3,
+        "name": "Brgy. Manaybanay Rice Basin",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "capacity_or_notes": "Low-lying agricultural basin prone to rapid sheet flooding",
+        "noah_url": "https://noah.up.edu.ph/know-your-hazards",
+        "noah_label": "Verify Flood Hazard on Project NOAH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.896,
+          11.1415
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 4,
+        "name": "Brgy. Halaba Low-Lying Sector",
+        "feature_type": "Flood",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Moderate road inundation up to 0.5m during sustained rains",
+        "noah_url": "https://noah.up.edu.ph/know-your-hazards",
+        "noah_label": "Verify Flood Hazard on Project NOAH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.878,
+          11.128
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 5,
+        "name": "Poblacion District 4 Drainage Zone",
+        "feature_type": "Flood",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Localized street ponding due to clogged drainage outfall",
+        "noah_url": "https://noah.up.edu.ph/know-your-hazards",
+        "noah_label": "Verify Flood Hazard on Project NOAH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.8882,
+          11.1305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 6,
+        "name": "Brgy. Dumarag Crossing",
+        "feature_type": "Flood",
+        "risk_level": "Low",
+        "capacity_or_notes": "Minor surface runoff; passable to light vehicles",
+        "noah_url": "https://noah.up.edu.ph/know-your-hazards",
+        "noah_label": "Verify Flood Hazard on Project NOAH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.881,
+          11.137
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 7,
+        "name": "Brgy. Yapad Upland Slope",
+        "feature_type": "Landslide",
+        "risk_level": "High",
+        "capacity_or_notes": "Steep weathered hillside; high rain-induced landslide risk",
+        "noah_url": "https://noah.up.edu.ph/know-your-hazards/landslide",
+        "noah_label": "Verify on Project NOAH Landslide Map"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.8645,
+          11.149
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 8,
+        "name": "Brgy. Lima-a Rolling Ridge",
+        "feature_type": "Landslide",
+        "risk_level": "High",
+        "capacity_or_notes": "Unstable soil mantle along upper barangay access road",
+        "noah_url": "https://noah.up.edu.ph/know-your-hazards/landslide",
+        "noah_label": "Verify on Project NOAH Landslide Map"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.859,
+          11.1455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 9,
+        "name": "Brgy. Cacawan Hillslope",
+        "feature_type": "Landslide",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Moderate slope instability; monitor tension cracks during storms",
+        "noah_url": "https://noah.up.edu.ph/know-your-hazards/landslide",
+        "noah_label": "Verify on Project NOAH Landslide Map"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.8685,
+          11.1395
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 10,
+        "name": "Brgy. Maricum Foot-Slope",
+        "feature_type": "Landslide",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Moderate debris-flow susceptibility near creek gully",
+        "noah_url": "https://noah.up.edu.ph/know-your-hazards/landslide",
+        "noah_label": "Verify on Project NOAH Landslide Map"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.8695,
+          11.121
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 11,
+        "name": "Brgy. Malitbogay Gentle Slope",
+        "feature_type": "Landslide",
+        "risk_level": "Low",
+        "capacity_or_notes": "Low landslide susceptibility; well-vegetated gentle terrain",
+        "noah_url": "https://noah.up.edu.ph/know-your-hazards/landslide",
+        "noah_label": "Verify on Project NOAH Landslide Map"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.8725,
+          11.1265
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 12,
+        "name": "Brgy. Macalpi-ay Elevated Plain",
+        "feature_type": "Landslide",
+        "risk_level": "Low",
+        "capacity_or_notes": "Minimal slope angle; stable ground conditions",
+        "noah_url": "https://noah.up.edu.ph/know-your-hazards/landslide",
+        "noah_label": "Verify on Project NOAH Landslide Map"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.876,
+          11.1155
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 13,
+        "name": "Pastrana Central School Evacuation Center",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Capacity: 500 evacuees | Elevated concrete classrooms",
+        "noah_url": "https://noah.up.edu.ph/know-your-hazards",
+        "noah_label": "Check Site Hazard Context on Project NOAH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.8868,
+          11.1338
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 14,
+        "name": "Pastrana Municipal Gymnasium",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Capacity: 650 evacuees | Primary municipal evacuation hub with generator",
+        "noah_url": "https://noah.up.edu.ph/know-your-hazards",
+        "noah_label": "Check Site Hazard Context on Project NOAH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.8849,
+          11.1322
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 15,
+        "name": "Juan Villablanca Memorial High School",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Capacity: 400 evacuees | Designated multi-barangay shelter",
+        "noah_url": "https://noah.up.edu.ph/know-your-hazards",
+        "noah_label": "Check Site Hazard Context on Project NOAH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.8895,
+          11.1355
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 16,
+        "name": "Brgy. Manaybanay Covered Court",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Capacity: 220 evacuees | Elevated barangay shelter",
+        "noah_url": "https://noah.up.edu.ph/know-your-hazards",
+        "noah_label": "Check Site Hazard Context on Project NOAH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.8935,
+          11.1428
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 17,
+        "name": "Brgy. Halaba Multi-Purpose Hall",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Capacity: 180 evacuees | Safe zone outside floodplain",
+        "noah_url": "https://noah.up.edu.ph/know-your-hazards",
+        "noah_label": "Check Site Hazard Context on Project NOAH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.8798,
+          11.1292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 18,
+        "name": "Brgy. Dumarag Barangay Hall & Court",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Capacity: 200 evacuees | Accessible along main highway",
+        "noah_url": "https://noah.up.edu.ph/know-your-hazards",
+        "noah_label": "Check Site Hazard Context on Project NOAH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.8825,
+          11.1365
+        ]
+      }
+    }
+  ]
+}
